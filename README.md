@@ -81,7 +81,7 @@ responsive-sushi-website/
 ├── js/
 │ └── main.js
 └── assets/
-└── img/
+  └── img/
 ```
 
 ---
