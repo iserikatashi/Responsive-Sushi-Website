@@ -41,7 +41,6 @@ No frameworks. No libraries. Pure fundamentals.
 
 ### 2️⃣ Semantic HTML Structure
 
-- Proper use of <header>, <nav>, <section>, <article>, <footer>
 - Accessibility-focused markup
 - SEO-friendly structure
 
