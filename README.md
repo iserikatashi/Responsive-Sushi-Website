@@ -72,6 +72,7 @@ No frameworks. No libraries. Pure fundamentals.
 
 ## 📂 Project Structure
 
+```
 responsive-sushi-website/
 │
 ├── index.html
@@ -81,6 +82,7 @@ responsive-sushi-website/
 │ └── main.js
 └── assets/
 └── img/
+```
 
 ---
 
@@ -99,7 +101,9 @@ responsive-sushi-website/
 
 1. Clone the repository:
 
+```
    git clone https://github.com/iserikatashi/responsive-sushi-website
+```
 
 2. Open index.html in your browser.
 
